@@ -1,0 +1,335 @@
+User Stories: Functional Requirements
+Priority
+Name
+Text(who, what, why)
+ 
+Create an account
+As a student, I want to register on the platform, so that I would have my personal account.
+ 
+Post a course
+As a student, I want to add my course, so that I can inform other student which skill I can teach.
+ 
+Delete a course
+As a student, I want to delete my course, so that I can cancel my course if It’s needed.
+ 
+Edit a course
+As a student, I want to edit my course, so that I can make sure the information are correct.
+ 
+View offered courses
+As a student, I want to view courses that are available, so that I know which courses I can register.
+ 
+Register for a course
+As a student, I want to register for course, so that I can use the offered course and learn the skill I was looking for.
+ 
+Cancel a registration
+As a student, I want to cancel my registration, that I registered for so that i can manage the courses I want to attend.
+Communication
+As an actor, I want to communicate with other users, so that we can exchange information regarding tutoring.
+View notification
+As an actor, I want to be notified of the changes on the platform, so that I get updates. 
+ 
+Search for a course
+As a student, I want to manually search for a course, so that I can find the course for my specific needs.
+ 
+Manage courses
+As an administrator, I want to delete a course, so that the platform is moderated.
+ 
+Manage accounts
+As an administrator, I want to delete a user’s profile, so that the platform is moderated.
+Actors:
+Administrator:
+Manages accounts and offered courses.
+ 
+Student:
+User who can post a course to teach and register for a course to learn new skills.
+Non-Functional Requirements:
+ID
+Name
+Text
+01
+02
+Use Case Description:
+Use Case
+Create an account
+Summary
+Student creates a new personal account 
+Actor
+Student.
+Precondition
+None.
+Post condition
+New account has been created.
+Base Sequence
+User selects “create”.
+User fills in details in the displayed form.
+Name
+Password 
+User selects “save”.
+System adds a new account. 
+Alternate sequence
+A1: validation Error
+System detects missing information.
+System display error message.
+System closes form from the window.
+ 
+ 
+Use Case
+Post a course
+Summary
+A new course is added.
+Actor
+Student.
+Precondition
+Student must be logged in.
+Post condition
+New course is added to the system.
+Base Sequence
+Student selects “post a course”.
+Student fills in course details in the displayed form.
+Course name
+Information 
+Student selects “save”.
+System adds new course to the system.
+Alternate Sequence
+A1: validation Error
+System detects missing information.
+System display error message.
+System closes form from the window.
+ 
+ 
+Use Case
+Delete a course
+Summary
+Existing course is deleted.
+Actor
+Student.
+Precondition
+Student must be logged in.
+Student selects the existing course that they offered from course list.
+Post condition
+Course is deleted from the system.
+Base Sequence
+User selects “delete course”.
+System displays a warning asking for confirmation.
+User selects “save”.
+System deletes the profile.
+Alternate Sequence
+A1: Cancel deleting
+User selects “cancel”.
+System closes course delete confirmation window.
+ 
+ 
+Use Case
+Edit a course
+Summary
+Existing course is updated.
+Actor
+Student.
+Precondition
+Student must be logged in.
+Student selects the existing course that they offered from course list.
+Post condition
+Course is updated.
+Base Sequence
+Student selects “edit course”.
+Student edits course details in the displayed form.
+Course name
+Information 
+Student selects “save”.
+System updates course on the system.
+Alternate Sequence
+A1: validation Error
+System detects missing information.
+System display error message.
+System closes form from the window.
+ 
+ 
+Use Case
+Register for a course
+Summary
+A student is registered for a course that’s been posted.
+Actor
+Student.
+Precondition
+Student must be logged in.
+Student selects the course they want to learn.
+Post condition
+student is registered for a course.
+Base Sequence
+User selects “register”.
+System asks for confirmation.
+Student selects “save”.
+ System register the student for the course
+Alternate Sequence
+A1: Cancel registration
+User selects “cancel”.
+System closes register confirmation window.
+ 
+ 
+ 
+Use Case
+Cancel a registration
+Summary
+A student cancels a course that was registered for.
+Actor
+Student.
+Precondition
+Student must be logged in.
+Student selects the course they want to cancel.
+Post condition
+student is not anymore on the course.
+Base Sequence
+User selects “cancel course”.
+System asks for confirmation.
+Student selects “save”.
+ System cancel the registration.
+Alternate Sequence
+A1: Cancel cancelation
+User selects “cancel”.
+System closes cancel confirmation window.
+ 
+ 
+ 
+Use Case
+View offered course
+Summary
+The Student can view the courses that’s been offered.
+Actor
+Student 
+Precondition
+Student must be logged in.
+Post condition
+Offered courses is displayed.
+Base Sequence
+The list is on the front page(when student is logged in the list pups up)
+Alternate Sequence
+None.
+ 
+ 
+Use Case
+Manage courses
+Summary
+The admin deletes the course.
+Actor
+Administrator
+Precondition
+Administrator must be logged in.
+Administer selects the course they want to delete. 
+Post condition
+The selected course is deleted.
+Base Sequence
+Administer selects “delete”
+System displays a warning asking for confirmation.
+Administer selects “save”.
+System deletes the course from the list.
+Alternate Sequence
+A1: Cancel deleting
+User selects “cancel”.
+System closes course delete confirmation window.
+ 
+ 
+Use case
+Manage accounts
+Summary
+The admin deletes the account.
+Actor
+Administrator
+Precondition
+Administrator must be logged in.
+Administer selects the course they want to delete.
+Post condition
+Selected account is deleted
+Base Sequence
+Administer selects “delete”.
+System displays a warning asking for confirmation.
+Administer selects “save”.
+System deletes they account.
+Alternate Sequence
+A1: Cancel deleting
+User selects “Cancel”.
+System closes course delete confirmation window.
+ 
+ 
+Use Case
+Communication
+Summary
+different types of actors in the system communicate with each other through the chat.
+Actor
+Administrator, Student.
+Precondition
+Actors must be logged in
+Post condition
+Messages are stored in the chat
+Actors can review the chat.
+Base Sequence
+Actor selects “chat”.
+System displays a list of actors.
+Actor selects the actor they want to have chat with.
+System displays chat history with them.
+Actor starts the chat.
+Alternate Sequence
+AS1: search the name
+Actor searches the name of the actor they what to have chat with.
+System displays the profile.
+Actor selects the profile.
+System displays the chat history.
+Actor starts the chat.
+ 
+ 
+Use case
+View notification 
+Summary
+The actor receive the notification.
+Actor
+Administrator, Student
+Precondition
+Actors must be logged in to the system.
+Post condition
+The notification is stored in the system
+Base Sequence
+An event occurs on the system.
+System generate a notification to relevant actor.
+System displays notification to the actor.
+Alternate Sequence
+AS1: Actor is offline
+System stores the notification.
+System displays it when actor is online.
+ 
+ 
+Use Case
+Search for a course
+Summary
+Student searches for a course they want to learn.
+Actor
+Student.
+Precondition
+Student must be logged in.
+Post condition
+The student finds the course
+Base Sequence
+Student selects “search”.
+Student searches for the skill they want to learn.
+System displays the courses that represent the skill.
+Student may register for the displayed courses.
+Alternate Sequence
+AS1: not found course
+System cannot find any courses about the searched skill.
+System displays an error message.
+System closes the search window. 
+ 
+Domain Model
+The domain model stared off from the rich picture creation of raising the main problem of this project that stems from the problem statement in the Project Description. How can the issue of lack of communication between those students who want to share their skills and those who want help in learning something be solved.
+This question was then extensively discussed by team members as the way of solving this is already partially known by requirements of this project that it must be a server client Java system.
+Idea as of now is a recommendation system that works based on user set parameters for what they are looking for. Once a person finds what they want to learn they are able to text the tutor for more information or to set a time and place where the tutoring will happen.After some partial feedback and reflections the team has decided that there is essentially one user base which is “User” or “Student” that can take up both roles as learner and tutor.
+Reasoning for this is that it will simplify the development process and will not require the students to create a second account when they want to become a tutor.
+This was followed by a rough sketch of the domain model that signifies the core functionalities of system as well as actors. Once the idea has been defined a more clear domain model was produced and from that it was refined more in detail.
+This as of now is the latest Domain model produced by the team however it is not the final one as team is still discussing the ideas of what functionalities are important for this kind of system.
+Sprint Information
+Before project period
+Sprint Length: 4 working days
+Reasoning. Sprint length for while the project members are fully attending classes will be 4 working days (Monday, Tuesday, Thursday, Friday). Wednesdays will be Sprint review days therefore not counted in the sprint itself.
+After project periodSprint Length: 2 working days
+Reasoning: Sprint length will be reduced due to fact that team members will not have classes during this period therefore more time will be or is expected to be allocated towards the semester project.
+Updated calendar with included sprint review dates:TBP
+Product Backlog
+Product Backlog will follow the priority according to the table of the user stories. Meaning that user story at the top of the table takes the priority. The priority has been decided by team with idea of what functionality has to exist before another can be implemented.Therefore the priority in the beginning will be focused on the user being able to create an account and post courses as users will need personal accounts and capabilities to post/manage their courses. Right after we need people to be able to view and interact with them. This comes after “creation” functionality with the idea of “How are the user base in the system be able to see the posted courses if there is no functionality to post them”. Right following this is the communication part. And lastly, the lowest priority user story being administrator rights in the system.
